@@ -11,7 +11,7 @@ Ask your agent in your own words. For example:
 
 ## What it can do
 
-- **Create drafts** with Video Variations, Smart Variations, Audience variations, Modular Builder sequences, Voiceover Remix, B-roll Remix, and Creative Copilot.
+- **Create drafts** with Video Variations, Smart Variations, Audience variations, Modular Builder sequences, Voiceover Remix, and Iterations (formerly Creative Copilot).
 - **Review drafts** through links that open each saved draft in the Sovran editor.
 - **Render selected drafts** after you approve the credit cost. Up to ten drafts from one project render together as one batch.
 - **Check progress** of creation and render jobs, and read finished video links again without another render.

@@ -1,6 +1,6 @@
 {
   "name": "sovran",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Create, review, and export video ad drafts from media saved in your Sovran projects.",
   "author": {
     "name": "Sovran",
@@ -15,7 +15,7 @@
   "interface": {
     "displayName": "Sovran",
     "shortDescription": "Create and review video ads",
-    "longDescription": "Create editable video ad drafts from media saved in your Sovran projects. Choose Video Variations, Smart Variations, Audience variations, Modular Builder sequences, Voiceover Remix, B-roll Remix, or Creative Copilot. Each draft opens in the Sovran editor for review. Nothing renders until you select drafts and approve the credit cost. Up to ten selected drafts from one project render together as one batch.\n\nSign in to Sovran and choose one workspace. The connection starts with Read access. It asks for Write, Generate, Delete, or Publish only when a task needs them. Actions follow your workspace role, paid plan, credits, and connection permissions.\n\nThe plugin uses media that is already saved in Sovran. Upload local files in the Sovran dashboard or with the Sovran CLI.",
+    "longDescription": "Create editable video ad drafts from media saved in your Sovran projects. Choose Video Variations, Smart Variations, Audience variations, Modular Builder sequences, Voiceover Remix, or Iterations (formerly Creative Copilot). Each draft opens in the Sovran editor for review. Nothing renders until you select drafts and approve the credit cost. Up to ten selected drafts from one project render together as one batch.\n\nSign in to Sovran and choose one workspace. The connection starts with Read access. It asks for Write, Generate, Delete, or Publish only when a task needs them. Actions follow your workspace role, paid plan, credits, and connection permissions.\n\nThe plugin uses media that is already saved in Sovran. Upload local files in the Sovran dashboard or with the Sovran CLI.",
     "developerName": "Sovran",
     "category": "Creativity",
     "capabilities": ["Video ad drafts", "Audience variations", "Draft review", "Batch rendering"],
